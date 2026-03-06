@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+functions/node_modules/
+functions/lib/
+
+# Expo / Metro
+.expo/
+dist/
+web-build/
+*.jsbundle
+
+# Native builds
+android/
+ios/
+
+# Environment variables (secrets)
+.env
+.env.local
+.env.*.local
+google-services.json
+GoogleService-Info.plist
+
+# Test coverage
+coverage/
+
+# Misc
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
